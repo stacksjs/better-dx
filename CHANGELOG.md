@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.41...v0.2.42)
+
+## 🔧 Chores
+
+- **deps**: bump pickier to ^0.1.97 and @stacksjs/gitlint to ^0.1.9 ([fed86c8](https://github.com/stacksjs/better-dx/commit/fed86c8)) _(by Chris Breuer)_ ([stacksjs/stacks#3292](https://github.com/stacksjs/stacks/issues/3292), [stacksjs/stacks#3383](https://github.com/stacksjs/stacks/issues/3383))
+
+## Contributors
+
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.40...v0.2.41)
 
 ## 🐛 Bug Fixes
