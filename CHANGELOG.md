@@ -1,3 +1,18 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.40...v0.2.41)
+
+## 🐛 Bug Fixes
+
+- keep dependency bot executables out of Stacks apps ([7f5d8dc](https://github.com/stacksjs/better-dx/commit/7f5d8dc)) _(by Chris)_
+
+## 💚 Continuous Integration
+
+- name the Pantry publish token PANTRY_TOKEN ([c67940f](https://github.com/stacksjs/better-dx/commit/c67940f)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.39...v0.2.40)
 
 ## 🐛 Bug Fixes
