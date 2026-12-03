@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.42...v0.2.43)
+
+## 🐛 Bug Fixes
+
+- **deps**: pickier 0.1.98, which reads a one-line body that shifts or compares ([1c22a7b](https://github.com/stacksjs/better-dx/commit/1c22a7b)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.41...v0.2.42)
 
 ## 🔧 Chores
