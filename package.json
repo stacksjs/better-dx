@@ -90,7 +90,7 @@
     "@types/bun": "^1.4.4",
     "bun-git-hooks": "^0.3.3",
     "bunfig": "^0.15.21",
-    "pickier": "^0.1.97",
+    "pickier": "^0.1.98",
     "ts-error-handling": "^0.1.4",
     "typescript": "7.1.0-dev.20261011.1"
   },
