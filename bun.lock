@@ -15,7 +15,7 @@
         "@types/bun": "^1.4.4",
         "bun-git-hooks": "^0.3.3",
         "bunfig": "^0.15.21",
-        "pickier": "^0.1.98",
+        "pickier": "^0.1.102",
         "ts-error-handling": "^0.1.4",
         "typescript": "7.1.0-dev.20261011.1",
       },
@@ -99,7 +99,7 @@
 
     "data-uri-to-buffer": ["data-uri-to-buffer@6.0.2", "", {}, "sha512-7hvf7/GW8e86rW0ptuwS3OcBGDjIi6SZva7hCyWC0yYry2cOPmLIjXAUHI6DK2HsnwJd9ifmt57i8eV2n4YNpw=="],
 
-    "pickier": ["pickier@0.1.98", "", { "dependencies": { "@stacksjs/clapp": "^0.2.17", "@stacksjs/clarity": "^0.3.24" }, "optionalDependencies": { "@stacksjs/ts-spell-check": "^0.1.1" }, "bin": { "pickier": "./dist/bin/cli.js" } }, "sha512-qpE1L8ApoCZsb+m7hJd5KduDq8sANCj3CmI4wllnymurMPi4GO7e6H4P1DSj3RJAk9VmK2UHqXZehYzHHuWq4w=="],
+    "pickier": ["pickier@0.1.102", "", { "dependencies": { "@stacksjs/clapp": "^0.2.17", "@stacksjs/clarity": "^0.3.24" }, "optionalDependencies": { "@stacksjs/ts-spell-check": "^0.1.1" }, "bin": { "pickier": "./dist/bin/cli.js" } }, "sha512-xTJLY4kKvUoxbg2PW2J52bGXUa7UZSUZyp6R3+FTDqeHVSMnDcwSf0Th6mICB/fOqWLoNgii6XNbIIoFPIPeXQ=="],
 
     "stx-router": ["stx-router@0.2.870", "", {}, "sha512-hmOdkauRtAGfcixCL4JghjZwQjzm0PWNqV/hoy7xf6FGOB/AH+iLX0A5vBePSN/i9laW0syWIqsMl1nluNCeiw=="],
 
