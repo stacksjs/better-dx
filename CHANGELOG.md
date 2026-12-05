@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.43...v0.2.44)
+
+## 🐛 Bug Fixes
+
+- **deps**: pickier 0.1.102, which sees parameters used under a template-literal return type and skips $ inside emphasis ([31f07fc](https://github.com/stacksjs/better-dx/commit/31f07fc)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.42...v0.2.43)
 
 ## 🐛 Bug Fixes
