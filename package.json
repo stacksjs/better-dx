@@ -80,7 +80,7 @@
     "typecheck": "bun --bun tsc --noEmit"
   },
   "dependencies": {
-    "@dtsx/bun": "^0.11.55",
+    "@dtsx/bun": "^0.12.1",
     "@stacksjs/bumpx": "^0.2.35",
     "@stacksjs/bunpress": "^0.2.31",
     "@stacksjs/clapp": "^0.2.17",
