@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.44...v0.2.45)
+
+## 🐛 Bug Fixes
+
+- **deps**: @dtsx/bun 0.12.1, which ends a statement at a line ending in an identifier named as ([8bedc6b](https://github.com/stacksjs/better-dx/commit/8bedc6b)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.43...v0.2.44)
 
 ## 🐛 Bug Fixes
