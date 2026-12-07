@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.45...v0.2.46)
+
+## 🐛 Bug Fixes
+
+- **deps**: pickier 0.2.2, which reads a regex in a declaration as one value ([36908c0](https://github.com/stacksjs/better-dx/commit/36908c0)) _(by glennmichael123)_
+
+## Contributors
+
+- _glennmichael123_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.44...v0.2.45)
 
 ## 🐛 Bug Fixes
