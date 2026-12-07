@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.46...v0.2.47)
+
+## 🐛 Bug Fixes
+
+- **deps**: back to pickier ^0.1.102 ([f0c861e](https://github.com/stacksjs/better-dx/commit/f0c861e)) _(by glennmichael123)_
+
+## Contributors
+
+- _glennmichael123_
+
 [Compare changes](https://github.com/stacksjs/better-dx/compare/v0.2.45...v0.2.46)
 
 ## 🐛 Bug Fixes
