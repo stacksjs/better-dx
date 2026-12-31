@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Pantry
-        uses: pantry-pm/pantry/packages/action@c7a4512c54606c2b0940e9809cb3454a2cbdf4fa # v0.11.205
+        uses: pantry-pm/pantry/packages/action@e9b3c9baf80a75c2650f0bb5dbf509158d874811 # v0.11.240
         with:
           version: 0.11.205
 
